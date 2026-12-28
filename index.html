@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AUREN Digital Studio | Criação de sites profissionais</title>
+<meta name="description" content="Sites institucionais e landing pages personalizados para empresas, pequenos negócios e autônomos. Solicite seu orçamento à AUREN.">
+<meta property="og:title" content="AUREN Digital Studio">
+<meta property="og:description" content="Presença digital com propósito.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#faf6f3">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%239a5752'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='%23faf6f3' font-family='serif'>A</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#faf6f3;--bege:#f1e9e1;--rosa:#ecd5d1;--queimado:#96544f;--texto:#4b403d;--suave:#6e615d;--metal:#b59a74;--card:#fffdfb;--sobre:#fff8f5;--serif:'Cormorant Garamond',Georgia,serif}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#221c1b;--bege:#2b2422;--rosa:#4a3331;--queimado:#d99b94;--texto:#f0e6e1;--suave:#c2b3ad;--card:#312927;--sobre:#2a1a18}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--texto);font:300 1.05rem/1.7 Jost,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:var(--serif);font-weight:500;line-height:1.15}
+h2{font-size:clamp(2rem,4.5vw,3.3rem);margin-bottom:1rem}
+h3{font-size:1.45rem;margin-bottom:.5rem}
+a{color:inherit;text-decoration:none}
+.w{width:min(1140px,90%);margin:auto}
+section{padding:clamp(4.5rem,10vw,8.5rem) 0}
+.intro{max-width:34rem;color:var(--suave)}
+.logo{font-size:1.5rem;letter-spacing:.3em}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid color-mix(in srgb,var(--metal) 35%,transparent)}
+header .w{display:flex;justify-content:space-between;align-items:center;min-height:76px}
+nav{display:flex;gap:2rem;font-size:.95rem}
+nav a:hover,footer a:hover{color:var(--queimado)}
+#menu{display:none;background:none;border:0;color:inherit;font:inherit;cursor:pointer}
+.btn{display:inline-block;padding:.95rem 1.8rem;border:1px solid var(--queimado);border-radius:99px;font:400 1rem Jost,sans-serif;cursor:pointer;background:transparent;color:var(--texto);transition:.3s}
+.btn:hover{transform:translateY(-2px)}
+.cheio{background:var(--queimado);color:var(--sobre)}
+:focus-visible{outline:2px solid var(--queimado);outline-offset:3px}
+.hero{padding:clamp(3rem,7vw,6rem) 0}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.marca{font-size:clamp(4rem,11vw,8.5rem);letter-spacing:.08em;color:var(--queimado);display:block;line-height:1}
+.marca+span{display:block;color:var(--suave);letter-spacing:.2em;margin-bottom:2.5rem}
+h1{font-size:clamp(1.8rem,3.2vw,2.7rem);margin-bottom:1.2rem}
+.acoes{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+.palco{position:relative;background:var(--rosa);border-radius:999px 999px 12px 12px;padding:6rem 1.8rem 3.5rem;animation:sobe 1.2s ease both}
+@keyframes sobe{from{opacity:0;transform:translateY(30px)}}
+.tela{--a:#7d5a50;--f:#f7f1ea;--t:#3d3230;background:var(--f);color:var(--t);border-radius:10px;overflow:hidden;box-shadow:0 24px 50px -24px #3d252166;font-size:.68rem;line-height:1.5}
+.barra{display:flex;gap:4px;padding:8px 10px;background:#e8dfd8}
+.barra i{width:7px;height:7px;border-radius:50%;background:#b9aaa3}
+.topo{display:flex;justify-content:space-between;padding:10px 16px;font-family:var(--serif)}
+.corpo{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;padding:12px 16px 16px;min-height:170px;align-items:center}
+.corpo b{font:500 1.35rem/1.15 var(--serif);display:block;margin-bottom:8px}
+.corpo em{display:inline-block;font-style:normal;background:var(--a);color:#fff;padding:3px 10px;border-radius:3px}
+.foto{height:100%;min-height:120px;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 35%,var(--f)),var(--a));border-radius:99px 99px 0 0}
+.faixa{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#0001;border-top:1px solid #0001}
+.faixa span{background:var(--f);padding:10px}
+.fone{position:absolute;width:34%;right:-4%;bottom:-2rem;border:5px solid #3d3230;border-radius:22px}
+.fone .corpo{grid-template-columns:1fr;min-height:0;padding:12px}
+.fone .foto{min-height:80px}
+.sobre{background:var(--bege)}
+.duas{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem}
+.sobre p{font:400 clamp(1.3rem,2.4vw,1.8rem)/1.6 var(--serif)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:3rem}
+.card{background:var(--card);padding:2.5rem;border-radius:4px;border-top:1px solid var(--metal);transition:.35s}
+.card:hover{background:var(--rosa);transform:translateY(-4px)}
+.projetos{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem 2rem;margin-top:3rem}
+.projetos figcaption{margin-top:1.2rem}
+.projetos small{display:block;color:var(--suave);font-size:.9rem}
+.adv{--a:#a98a58;--f:#1f2933;--t:#f2ede3}
+.med{--a:#4f8583;--f:#f3f8f7;--t:#20393b}
+.med .corpo{grid-template-columns:1fr 1.2fr}.med .foto{order:-1;border-radius:12px}
+.imo{--a:#5c6b4f;--f:#f4f2ec;--t:#2c3027}
+.imo .corpo{grid-template-columns:1fr;text-align:center}.imo .foto{display:none}
+.imo .faixa span{min-height:80px;display:flex;align-items:end;background:linear-gradient(#a9b59c,#f4f2ec 75%)}
+.srv{--a:#b8552f;--f:#fbf4ea;--t:#33241d}
+.srv .foto{border-radius:50%;height:130px;width:130px;justify-self:center}
+.processo{background:var(--rosa)}
+ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:3.5rem;counter-reset:p}
+li{counter-increment:p;border-top:1px solid var(--queimado);padding-top:1.2rem}
+li::before{content:counter(p);display:block;font:400 3rem var(--serif);color:var(--queimado)}
+.planos{text-align:center}.planos .intro{margin:0 auto 2rem}
+.mensal{max-width:680px;margin:0 auto 2.5rem;padding:2rem;border:1px solid var(--metal);border-radius:200px 200px 4px 4px;padding-top:3.5rem}
+.contato{background:var(--bege)}
+form{display:grid;gap:1.3rem}
+label{display:grid;gap:.3rem;font-size:.95rem}
+input,select,textarea{width:100%;font:300 1rem Jost,sans-serif;color:var(--texto);background:var(--card);border:1px solid color-mix(in srgb,var(--metal) 60%,transparent);border-radius:4px;padding:.85rem}
+footer{padding:4rem 0 2rem;font-size:.95rem}
+footer .g{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:2rem}
+footer strong{display:block;font-weight:500;margin-bottom:.6rem}
+footer a{display:block}
+.direitos{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #b59a7455;color:var(--suave)}
+.js .rev{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}
+.js .rev.vis{opacity:1;transform:none}
+@media(max-width:860px){
+#menu{display:block}
+nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--bg);flex-direction:column;padding:1.5rem 5%;gap:1rem}
+nav.aberto{display:flex}
+.hero .w,.duas,.projetos{grid-template-columns:1fr}
+ol,footer .g{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){.cards,ol,footer .g{grid-template-columns:1fr}.palco{padding:5rem 1rem 3rem}.card{padding:1.8rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rev{opacity:1;transform:none}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"AUREN Digital Studio","slogan":"Presença digital com propósito.","description":"Criação de sites institucionais, landing pages, design personalizado, manutenção e suporte."}</script>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#inicio">AUREN</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#processo">Como funciona</a><a href="#contato">Contato</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="w">
+<div>
+<span class="marca logo">AUREN</span><span>Digital Studio</span>
+<h1>Seu negócio merece uma presença digital à altura.</h1>
+<p class="intro">Criamos sites estratégicos, modernos e personalizados para transformar a presença digital da sua empresa.</p>
+<div class="acoes"><a class="btn cheio" href="#contato">Solicitar orçamento</a><a class="btn" href="#servicos">Conhecer nossos serviços</a></div>
+</div>
+<div class="palco" aria-hidden="true">
+<div class="tela"><div class="barra"><i></i><i></i><i></i></div><div class="topo"><span>Maison Clara</span><span>Ateliê · Agenda</span></div><div class="corpo"><div><b>Beleza em cada detalhe</b><p>Atendimento com hora marcada.</p><em>Agendar</em></div><div class="foto"></div></div><div class="faixa"><span>Coleções</span><span>Sob medida</span><span>Visitas</span></div></div>
+<div class="tela fone"><div class="corpo"><div class="foto"></div><div><b>Maison Clara</b><em>Agendar</em></div></div></div>
+</div>
+</div></section>
+
+<section class="sobre" id="sobre"><div class="w duas rev">
+<div><h2>Sobre a AUREN</h2><span class="intro">Um estúdio digital focado em transformar negócios por meio de experiências digitais profissionais.</span></div>
+<p>A AUREN nasceu com o propósito de aproximar marcas do mundo digital. Desenvolvemos sites que unem estética, funcionalidade e estratégia, criando experiências que valorizam cada negócio.</p>
+</div></section>
+
+<section id="servicos"><div class="w rev"><h2>Serviços</h2><p class="intro">Do primeiro site ao cuidado contínuo depois da publicação.</p>
+<div class="cards">
+<article class="card"><h3>Sites institucionais</h3><p>Sites profissionais para empresas e profissionais autônomos.</p></article>
+<article class="card"><h3>Landing pages</h3><p>Páginas estratégicas para divulgar serviços e captar clientes.</p></article>
+<article class="card"><h3>Design personalizado</h3><p>Identidade visual e estrutura adaptadas à proposta de cada negócio.</p></article>
+<article class="card"><h3>Manutenção e suporte</h3><p>Acompanhamento técnico e atualizações do seu site.</p></article>
+</div></div></section>
+
+<section id="portfolio" class="sobre"><div class="w"><h2>Portfólio</h2><p class="intro">Projetos demonstrativos, criados para mostrar possibilidades. As marcas são fictícias.</p>
+<div class="projetos">
+<figure class="rev"><div class="tela adv" aria-hidden="true"><div class="topo"><span>VALENÇA &amp; PRADO</span><span>Áreas · Equipe · Contato</span></div><div class="corpo"><div><b>Direito com clareza e rigor</b><p>Consultoria empresarial, civil e trabalhista.</p><em>Agendar reunião</em></div><div class="foto"></div></div><div class="faixa"><span>Empresarial</span><span>Civil</span><span>Trabalhista</span></div></div><figcaption><h3>Valença &amp; Prado</h3><small>Escritório de advocacia · Projeto demonstrativo</small></figcaption></figure>
+<figure class="rev"><div class="tela med" aria-hidden="true"><div class="topo"><span>Clínica Serena</span><span>Especialidades · Convênios</span></div><div class="corpo"><div><b>Cuidado que começa na escuta</b><p>Consultas com horário marcado.</p><em>Marcar consulta</em></div><div class="foto"></div></div><div class="faixa"><span>Clínica geral</span><span>Dermatologia</span><span>Pediatria</span></div></div><figcaption><h3>Clínica Serena</h3><small>Clínica médica · Projeto demonstrativo</small></figcaption></figure>
+<figure class="rev"><div class="tela imo" aria-hidden="true"><div class="topo"><span>Morada Alta</span><span>Comprar · Alugar</span></div><div class="corpo"><div><b>Encontre seu próximo endereço</b><em>Buscar imóveis</em></div></div><div class="faixa"><span>Casa no campo</span><span>Apartamento</span><span>Cobertura</span></div></div><figcaption><h3>Morada Alta</h3><small>Imobiliária · Projeto demonstrativo</small></figcaption></figure>
+<figure class="rev"><div class="tela srv" aria-hidden="true"><div class="topo"><span><b>prumo.</b></span><span>Serviços · Orçamento</span></div><div class="corpo"><div><b>Reformas sem dor de cabeça</b><p>Pintura, elétrica e reparos.</p><em>Pedir visita</em></div><div class="foto"></div></div><div class="faixa"><span>Pintura</span><span>Elétrica</span><span>Reparos</span></div></div><figcaption><h3>Prumo</h3><small>Empresa de serviços · Projeto demonstrativo</small></figcaption></figure>
+</div></div></section>
+
+<section class="processo" id="processo"><div class="w rev"><h2>Como funciona</h2>
+<ol><li>Conversamos sobre as necessidades do seu negócio.</li><li>Desenvolvemos uma proposta personalizada.</li><li>Criamos e apresentamos o site.</li><li>Realizamos os ajustes e entregamos o projeto.</li></ol></div></section>
+
+<section class="planos" id="planos"><div class="w rev"><h2>Cada projeto, uma proposta</h2><p class="intro">Negócios diferentes pedem soluções diferentes. O orçamento é definido a partir dos seus objetivos, do conteúdo e das funcionalidades necessárias.</p>
+<div class="mensal"><h3>Manutenção e suporte mensal</h3><p>Se preferir, seguimos com você após a entrega, com acompanhamento técnico e atualizações.</p></div>
+<a class="btn cheio" href="#contato">Solicitar proposta</a></div></section>
+
+<section class="contato" id="contato"><div class="w duas">
+<div><h2>Vamos construir sua presença digital?</h2><p class="intro">Conte sobre o seu negócio. Você pode chamar direto ou preencher o formulário.</p><div class="acoes"><a class="btn cheio wpp" href="#contato" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div>
+<form id="form">
+<label>Nome<input name="nome" autocomplete="name" required></label>
+<label>Empresa<input name="empresa" autocomplete="organization"></label>
+<label>Serviço desejado<select name="servico" required><option value="">Selecione</option><option>Site institucional</option><option>Landing page</option><option>Design personalizado</option><option>Manutenção e suporte</option></select></label>
+<label>Mensagem<textarea name="msg" rows="4" required></textarea></label>
+<button class="btn cheio">Enviar pelo WhatsApp</button>
+</form></div></section>
+</main>
+<footer><div class="w">
+<div class="g">
+<div><span class="logo">AUREN</span><p>Digital Studio<br>Presença digital com propósito.</p></div>
+<div><strong>Navegação</strong><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#portfolio">Portfólio</a><a href="#processo">Como funciona</a></div>
+<div><strong>Serviços</strong><a href="#servicos">Sites institucionais</a><a href="#servicos">Landing pages</a><a href="#servicos">Design personalizado</a><a href="#servicos">Manutenção e suporte</a></div>
+<div><strong>Contato e redes</strong><a class="wpp" href="#contato" target="_blank" rel="noopener">WhatsApp</a><a data-rede="instagram">Instagram</a><a data-rede="linkedin">LinkedIn</a></div>
+</div>
+<p class="direitos">© <span id="ano">2026</span> AUREN Digital Studio. Todos os direitos reservados.</p>
+</div></footer>
+<script>
+// ===== CONFIGURE AQUI =====
+const CONFIG = {
+  whatsapp: "5500000000000", // 55 + DDD + número, só dígitos
+  instagram: "https://instagram.com/seuperfil",
+  linkedin: "https://linkedin.com/company/seuperfil"
+};
+const zap = t => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
+document.querySelectorAll('.wpp').forEach(a => a.href = zap('Olá, AUREN! Gostaria de solicitar um orçamento.'));
+document.querySelectorAll('[data-rede]').forEach(a => { a.href = CONFIG[a.dataset.rede]; a.target = '_blank'; a.rel = 'noopener'; });
+document.getElementById('ano').textContent = new Date().getFullYear();
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(e.target));
+  window.open(zap(`Olá, AUREN! Sou ${d.nome}${d.empresa ? ', da ' + d.empresa : ''}.\nServiço: ${d.servico}\n\n${d.msg}`), '_blank', 'noopener');
+});
+const menu = document.getElementById('menu'), nav = document.getElementById('nav');
+const abrir = v => { nav.classList.toggle('aberto', v); menu.setAttribute('aria-expanded', v); };
+menu.onclick = () => abrir(!nav.classList.contains('aberto'));
+nav.onclick = () => abrir(false);
+if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } }), { threshold: .08 });
+  document.querySelectorAll('.rev').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
